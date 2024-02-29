@@ -1,5 +1,7 @@
 # Welcome to the Attendly Wiki
-Here we will discuss and record important information to do with our project. 
-  Welcome to the Optuna developer's wiki!
+Here we will discuss and record important information to do with our project
 
-[Coding Style Conventions](https://github.com/optuna/optuna/wiki/Coding-Style-Conventions)
+## Project Definition
+Our Solution for **Charity Right** 
+
+
