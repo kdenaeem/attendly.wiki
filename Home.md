@@ -11,7 +11,7 @@ The solution implementation will be made using
  * Flutter 
  * Proposed Facial Recognition Libraries
     * FaceNet
-* * * * Can be trained on custom datasets, allowing us to target diverse audience
+      * Can be trained on custom datasets, allowing us to target diverse audience
 * * * * Requires more computational resource
     * Google ML Kit
 * * * * User Friendly and well documented, also comes with pre-trained algorithm 
