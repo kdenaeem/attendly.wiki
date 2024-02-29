@@ -1,4 +1,4 @@
-#Welcome to the Attendly Wiki
+# Welcome to the Attendly Wiki
 Here we will discuss and record important information to do with our project
 Welcome to the Optuna developer's wiki!
 
