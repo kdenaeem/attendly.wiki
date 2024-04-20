@@ -7,7 +7,7 @@ Our Solution for **Charity Right** is to use Deep Learning facial recognition so
 Attendance is a critical measure wherein it allows Charity Right to ensure that the work they are doing is working in the schools. One challenge we identified is the workload faced by teachers, which can impact their ability to record attendance accurately, our solution aims to bring efficiency and transparency by a streamlined solution using Deep learning facial recognition software. This will give Charity Right with reliable data to evaluate the success of their school meals program, helping them continue to make a positive impact. 
 
 ## Solution Definition
-The solution implementation will be made using 
+For the solution, we have proposed a set of library that could potentially be used for facial recognition. 
  * Flutter 
  * Proposed Facial Recognition Libraries
     * FaceNet
@@ -20,7 +20,16 @@ The solution implementation will be made using
       * pretty powerful and extensive customisation tools
       * harder to integrate with flutter and takes a custom training model
 
+We decided to use FaceNet model and [TensorFlow](https://pub.dev/packages/tflite_flutter) because we found that FaceNet was the most efficient model in terms of recognising faces. 
 
+## Face Recognition Database
+Using sqflite in flutter we now needed a system of storing the recognised and assigning them to a name so that once registered, they can be ticked off. 
+![image](https://github.com/kdenaeem/attendly/assets/10659597/36ed308c-1171-4bbb-a6e0-1f949414b7c2)
+
+This is a class definition for a recognition object that will be stored in the recognised faces database. 
+As you can see there is an embedding object which is the way a model stores a face from the feature extraction into a vector array. Once a face is displayed on the camera, the embedding will be calculated and compared with the existing embedding on the database and we then use distance from the current embedding of the face displayed and compare this to the embeddings of each stored face in the database. 
+
+The model used FaceNet has been trained to correctly identify faces by collecting millions of samples of faces through various machine learning techniques. For more info, please check this paper https://arxiv.org/ftp/arxiv/papers/1804/1804.07573.pdf
 
 
  
