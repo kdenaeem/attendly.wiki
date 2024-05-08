@@ -32,7 +32,20 @@ As you can see there is an embedding object which is the way a model stores a fa
 The model used FaceNet has been trained to correctly identify faces by collecting millions of samples of faces through various machine learning techniques. For more info, please check this paper https://arxiv.org/ftp/arxiv/papers/1804/1804.07573.pdf
 
 
- 
+## Marking Attendance 
+After successfully recognising the faces and storing them onto an sql database with a name and embedding, now its time to mark the attendance of the faces and store this as well on a database.
+I've designed a model class that looks something like this 
+
+
+![image](https://github.com/kdenaeem/attendly/assets/10659597/77e47323-5f8b-4644-9df4-e121b45a6875)
+
+
+I also implemented a [factory method](https://dart.dev/language/constructors#factory-constructors) in flutter which helps return an instance form cache and this helps to improve our performance when marking the attendance in real time
+
+![image](https://github.com/kdenaeem/attendly/assets/10659597/ceb2a267-b649-466b-8d6b-8e747dc8530f)
+
+Now we have a model of the attendance record which can be used to store in a database. The next step is to modify the DatabaseHelper to include methods for updating and inserting the attendance record. 
+
 
 
 
