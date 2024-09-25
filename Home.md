@@ -1,6 +1,8 @@
 # Welcome to the Attendly Wiki
 Here we will discuss and record various important information to do with our Solution and its implementation. 
 
+[Here is a demo of the app](https://drive.google.com/file/d/1vbIJ7SuH_Qlw6YozkpivTz9K2_gEbVb5/view?usp=sharing)
+![](https://drive.google.com/file/d/1vbIJ7SuH_Qlw6YozkpivTz9K2_gEbVb5/view?usp=sharing)
 ## Problem Statement and Solution
 Our Solution for **Charity Right** is to use Deep Learning facial recognition software to mark and record attendance.  
 
